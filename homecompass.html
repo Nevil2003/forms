@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Compass Beta Waitlist</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for Inter font and custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // Custom colors based on the provided logo
+                        'compass-blue': '#102B73', // A deep, techy blue/navy
+                        'compass-gray': '#5E6D87', // The gray used in the logo text
+                        'compass-light': '#F3F4F6', // Light gray background
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Load Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom animation for the compass needle/spin */
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .compass-spin {
+            animation: spin 10s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-compass-light min-h-screen font-sans">
+
+    <!-- Main Container -->
+    <div class="flex flex-col items-center justify-center py-12 px-4">
+        
+        <!-- Logo and Header (Updated to use the uploaded logo image) -->
+        <header class="text-center mb-12">
+            <!-- Logo Image -->
+            <img 
+                src="uploaded:WhatsApp Image 2025-10-02 at 1.36.42 PM.jpeg-8021b7be-c00e-40f5-860d-b570ca905961" 
+                alt="Home Compass A Mastical Company Logo" 
+                class="mx-auto w-40 md:w-56 mb-4"
+                onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='block';"
+            >
+            
+            <!-- Fallback content in case the image fails to load -->
+            <div id="logo-fallback" class="hidden">
+                <div class="text-6xl text-compass-blue mb-2">
+                    <span class="text-7xl">🏠</span><span class="text-compass-blue text-5xl font-extrabold -ml-4">🧭</span>
+                </div>
+                <div class="text-4xl font-extrabold text-gray-900 tracking-tight mb-1">
+                    <span class="text-compass-blue">HOME</span> 
+                    <span class="text-compass-gray">COMPASS</span>
+                </div>
+                <p class="text-sm text-compass-gray font-medium mb-4 tracking-wider">A MastiCAL Company</p>
+            </div>
+
+            <!-- Brand Slogan -->
+            <p class="text-xl text-compass-blue font-semibold">Your Vision. Your Control.</p>
+        </header>
+
+        <!-- Hero Section & Value Proposition -->
+        <main class="w-full max-w-4xl bg-white shadow-2xl rounded-xl p-8 md:p-12">
+            
+            <section class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+                    Tired of Settling? <span class="text-compass-blue">Take Back Control.</span>
+                </h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    We're building the first design support platform where your vision is the only priority. Join the Beta and discover a smarter way to build your dream home.
+                </p>
+            </section>
+
+            <!-- Key Features Section -->
+            <div class="grid md:grid-cols-3 gap-6 mb-12 text-center">
+                <!-- Feature 1: Veto Power -->
+                <div class="p-6 bg-compass-light rounded-lg shadow-inner">
+                    <span class="text-4xl mb-2 block">🚫</span>
+                    <h3 class="font-bold text-xl mb-1 text-gray-900">Get Veto Power</h3>
+                    <p class="text-sm text-gray-600">Never compromise on your dream again. Our system ensures the customer always has the final say.</p>
+                </div>
+                <!-- Feature 2: A La Carte -->
+                <div class="p-6 bg-compass-light rounded-lg shadow-inner">
+                    <span class="text-4xl mb-2 block">⏱️</span>
+                    <h3 class="font-bold text-xl mb-1 text-gray-900">A La Carte Advice</h3>
+                    <p class="text-sm text-gray-600">Hire pros for 30-minute consults or specific tasks like sourcing—no full commitments needed.</p>
+                </div>
+                <!-- Feature 3: Verified Pros -->
+                <div class="p-6 bg-compass-light rounded-lg shadow-inner">
+                    <span class="text-4xl mb-2 block">⭐</span>
+                    <h3 class="font-bold text-xl mb-1 text-gray-900">Vetted Expert Guides</h3>
+                    <p class="text-sm text-gray-600">Connect with highly-rated designers who are committed to executing *your* vision, not theirs.</p>
+                </div>
+            </div>
+            
+            <!-- Signup Form Area -->
+            <section id="signup-section" class="bg-compass-blue/10 p-6 sm:p-10 rounded-xl border border-compass-blue/20">
+                <h3 class="text-2xl font-bold text-center text-gray-800 mb-6">
+                    Join the Closed Beta Waitlist
+                </h3>
+                
+                <!-- The Form -->
+                <form id="beta-form" class="max-w-md mx-auto space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                        <input type="text" id="name" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-compass-blue focus:border-compass-blue" placeholder="Jane Doe">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                        <input type="email" id="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-compass-blue focus:border-compass-blue" placeholder="you@email.com">
+                    </div>
+                    <button type="submit" class="w-full bg-compass-blue text-white font-bold py-3 px-4 rounded-lg hover:bg-compass-blue/90 transition duration-200 shadow-md">
+                        Secure My Spot on the Waitlist
+                    </button>
+                    <p class="text-center text-xs text-gray-500 mt-2">We promise not to compromise your inbox.</p>
+                </form>
+
+                <!-- Confirmation Message (Hidden initially) -->
+                <div id="confirmation-message" class="hidden text-center p-8 bg-green-50 rounded-lg">
+                    <div class="text-5xl mb-4">✅</div>
+                    <h4 class="text-2xl font-bold text-green-700 mb-2">Success! You're on the list.</h4>
+                    <p class="text-green-600">Thank you for joining the Home Compass Beta. We'll email you soon with your access details and instructions on how to start your first Quick Consult!</p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-gray-500 text-sm">
+            &copy; 2024 Home Compass, a Mastical Technologies Project.
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('beta-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+
+            // In a real application, you would send this data to your backend here.
+            console.log('Beta Signup Submitted:', { name, email });
+
+            // 1. Hide the form
+            document.getElementById('beta-form').classList.add('hidden');
+            
+            // 2. Show the confirmation message
+            document.getElementById('confirmation-message').classList.remove('hidden');
+
+            // Optional: Scroll to the confirmation message for visibility
+            document.getElementById('signup-section').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
